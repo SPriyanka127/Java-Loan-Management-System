@@ -1,0 +1,9 @@
+# Compiled Java files
+bin/
+*.class
+
+# Local database
+application.db
+*.db
+*.sqlite
+*.sqlite3

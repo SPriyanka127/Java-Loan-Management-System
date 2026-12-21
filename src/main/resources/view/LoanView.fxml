@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+
+<VBox prefHeight="500.0" prefWidth="900.0"
+      xmlns="http://javafx.com/javafx/18"
+      xmlns:fx="http://javafx.com/fxml/1">
+
+    <children>
+
+        <Label fx:id="title" text="My Loans" />
+
+        <TableView fx:id="loanTable" prefHeight="350.0">
+            <columns>
+                <TableColumn fx:id="loanIdColumn" text="Loan ID" />
+                <TableColumn fx:id="itemCodeColumn" text="Item Code" />
+                <TableColumn fx:id="itemNameColumn" text="Item Name" />
+                <TableColumn fx:id="borrowerColumn" text="Borrower" />
+                <TableColumn fx:id="categoryColumn" text="Category" />
+                <TableColumn fx:id="loanDateColumn" text="Loan Date" />
+                <TableColumn fx:id="dueDateColumn" text="Due Date" />
+                <TableColumn fx:id="returnDateColumn" text="Return Date" />
+                <TableColumn fx:id="statusColumn" text="Status" />
+                <TableColumn fx:id="noteColumn" text="Note" />
+            </columns>
+        </TableView>
+
+        <HBox spacing="10.0">
+            <children>
+                <Button fx:id="addLoan" text="New Loan" />
+                <Button fx:id="editLoan" text="Edit Loan" />
+                <Button fx:id="returnLoan" text="Mark Returned" />
+                <Button fx:id="deleteLoan" text="Delete Loan" />
+                <Button fx:id="refresh" text="Refresh" />
+                <Button fx:id="exportLoans" text="Export All Loans" />
+                <Button fx:id="back" text="Back" />
+            </children>
+        </HBox>
+
+    </children>
+</VBox>
